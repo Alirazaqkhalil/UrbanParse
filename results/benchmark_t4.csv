@@ -1,0 +1,4 @@
+model,best_epoch,validation_miou_percent,parameters,latency_ms_t4,fps_t4,peak_allocated_vram_gb_t4
+U-Net + ResNet-34,30,50.977,24438979,33.77,29.61,0.465
+DeepLabV3 + ResNet-50,27,55.571,39638355,88.63,11.28,0.496
+SegFormer-B0,28,53.415,3719027,41.74,23.96,0.787
