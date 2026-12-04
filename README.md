@@ -17,7 +17,15 @@ UrbanParse is an educational computer vision project that compares three approac
 
 ## Visual Results — Semantic Segmentation in Action
 
-The command-line and Gradio tools provide an RGB input, a color-coded prediction mask, and an overlay. An input, mask, and overlay from the same road image make it possible to compare model predictions directly. You can create these views with the [local inference instructions](#predict-on-one-image).
+### U-Net + ResNet-34
+
+| Road image | Predicted class mask | Prediction overlay |
+| :---: | :---: | :---: |
+| ![Dashcam road scene with cars stopped at a traffic light](assets/images/unet-input.jpg) | ![U-Net prediction showing road, cars, vegetation, and sky in distinct colors](assets/images/unet-mask.png) | ![U-Net semantic predictions overlaid on the road image](assets/images/unet-overlay.jpg) |
+
+User-supplied UrbanParse CPU inference on a 670 × 377 image. The mask shows predicted classes. The overlay uses 50% opacity. License plates and the dashcam timestamp are obscured in the road image and overlay. No ground-truth labels were used for this example.
+
+[Run local inference](#predict-on-one-image)
 
 ## Model Performance — Accuracy vs Efficiency
 
