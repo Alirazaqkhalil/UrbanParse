@@ -9,7 +9,9 @@ an optional Gradio demo, evaluation utilities, the original Colab training
 pipeline, and measured benchmark results.
 
 > **Project status:** trained and compared on 998 cleaned validation images.
-> **GitHub repository:** publication pending. **Weights:** not included in Git;
+> **GitHub repository:**  
+> https://github.com/Alirazaqkhalil/UrbanParse  
+> **Weights:** not included in Git;
 > must be copied into `checkpoints/` or uploaded separately to an actual
 > Hugging Face model repository. No deployment or URL is claimed by this ZIP.
 
@@ -76,7 +78,7 @@ Python **3.10+** (3.11 recommended), with enough RAM and a compatible PyTorch
 installation. For GPU, install a PyTorch build matching your CUDA runtime.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/UrbanParse.git
+git clone https://github.com/Alirazaqkhalil/UrbanParse.git
 cd UrbanParse
 python -m venv .venv
 # Activate the venv (Windows PowerShell: .venv\Scripts\Activate.ps1)
