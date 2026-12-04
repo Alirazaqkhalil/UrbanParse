@@ -1,0 +1,3 @@
+# Install CPU/CUDA-matched torch and torchvision for your system first if needed.
+# Then use: python -m pip install -e ".[demo,eval]"
+-e .

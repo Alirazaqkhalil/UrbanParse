@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urbanparse"
+version = "0.1.0"
+description = "Reproducible road-scene semantic segmentation benchmark and checkpoint inference"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "UrbanParse contributors"}]
+keywords = ["computer-vision", "semantic-segmentation", "BDD100K", "PyTorch"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+dependencies = [
+    "numpy>=1.24,<3",
+    "pillow>=10,<13",
+    "torch>=2.3,<3",
+    "torchvision>=0.18,<1",
+    "segmentation-models-pytorch>=0.4,<1",
+    "transformers>=4.45,<5",
+    "huggingface_hub>=0.27,<3",
+]
+
+[project.optional-dependencies]
+demo = ["gradio>=5,<7"]
+eval = ["tqdm>=4.66,<5", "pandas>=2,<4", "matplotlib>=3.8,<4"]
+dev = ["pytest>=8,<10", "ruff>=0.8,<1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
